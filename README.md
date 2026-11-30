@@ -8,7 +8,7 @@ The repository is organized into three main folders:
 
 - **`data/`** – Datasets used in the analyses.
 - **`figures/`** – Figures generated for the study.
-- - **`results/`** – Results generated for the study.
+- **`results/`** – Results generated for the study.
 - **`scripts/`** – Scripts used for data processing, statistical analyses, and figure generation.
 
 The data and scripts are provided to support the reproducibility of the analyses and facilitate further research on climate geography and ecosystem services.
